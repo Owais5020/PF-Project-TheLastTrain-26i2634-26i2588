@@ -1,0 +1,30 @@
+===========================================
+ THE LAST TRAIN - FINAL SESSION REPORT
+===========================================
+RESULT           : VICTORY
+FINAL SCORE      : 520 / 520
+REMAINING ENERGY : 9 / 100
+REMAINING TIME   : 1 / 50
+
+OBJECTIVES CHECKLIST:
+[X] Master Key Collected
+[X] Clue Digit 4 Found
+[X] Clue Digit 2 Found
+[X] Clue Digit 7 Found
+[X] Cabinet Unlocked (Code 427)
+[X] Train Key Acquired
+[X] Fuse Collected
+[X] Fuse Installed at Control Panel
+[X] Lift Pass Collected
+[X] Lift 2 Fully Working
+[X] Passenger Rescued
+[X] Cat Carrier Collected
+[X] Cat Secured
+[X] Train Prepared & Boarded
+Objectives Completed: 14 / 14
+
+SESSION AUDIT:
+- The train left with the passenger and the cat on board.
+- Passenger: Rescued
+- Cat      : Secured
+- Train Key: Acquired
